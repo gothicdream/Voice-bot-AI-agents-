@@ -12,7 +12,7 @@ Download the tesseract-ocr-w64-setup-5.4.0.20240606
 [![Python](https://img.shields.io/badge/Python-081327?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/)
 [![LiveKit](https://img.shields.io/badge/LiveKit-081327?style=for-the-badge&logoColor=FFFFFF)](https://livekit.io/)
 [![Ollama](https://img.shields.io/badge/Ollama-081327?style=for-the-badge&logo=ollama&logoColor=FFFFFF)](https://ollama.com/)
-[![Deepgram](https://img.shields.io/badge/Deepgram-081327?style=for-the-badge&logo=deepgram&logoColor=13E6A6)](https://deepgram.com/)
+[![Deepgram](https://img.shields.io/badge/Deepgram-E042FF?style=for-the-badge)](https://deepgram.com/)
 [![ElevenLabs](https://img.shields.io/badge/ElevenLabs-081327?style=for-the-badge&logo=elevenlabs&logoColor=FFFFFF)](https://elevenlabs.io/)
 
 [![MongoDB](https://img.shields.io/badge/MongoDB-081327?style=for-the-badge&logo=mongodb&logoColor=47A248)](https://www.mongodb.com/)
